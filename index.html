@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body style="text-align:center; margin-top:50px;">
+
+<button onclick="throwConfetti()" style="font-size:20px; padding:10px 20px;">
+  🎉 Click Me!
+</button>
+
+<script>
+function throwConfetti() {
+  confetti({
+    particleCount: 120,
+    spread: 80,
+    origin: { y: 0.6 }
+  });
+}
+</script>
+
+</body>
+</html>
